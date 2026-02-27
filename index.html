@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gael</title>
+</head>
+<body>
+    <h1>Formulario de Contacto</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Datos personales:</legend>
+            <label for="nombre">Nombre:</label>
+            <input id="nombre" name="nombre" type="text" required>
+            <br>
+            <br>
+            <label for="correo">Correo:</label>
+            <input id="correo" name="correo" type="email" required>
+            <br>
+            <br>
+            <label for="edad">Edad:</label>
+            <input id="edad" name="edad" type="number" min="18" max="60" required>
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend>Genero:</legend>
+            <input id="F" name="genero" type="radio" value="femenino">
+            <label for="F">Femenino</label>
+            <br>
+            <br>
+            <input id="M" name="genero" type="radio" value="masculino">
+            <label for="M">Masculino</label>
+            <br>
+            <br>
+            <input id="O" name="genero" type="radio" value="otro">
+            <label for="O">Otro</label>
+        </fieldset>
+        <fieldset>
+            <legend>Tu opinion es importante para nosotros</legend>
+            <label for="comentarios">Comentarios</label> <br>
+            <textarea name="comentarios" id="comentarios" cols="30" rows="6"></textarea>
+        </fieldset>
+        <button type="submit">Enviar</button>
+        <button type="reset">Borrar</button>
+    </form> 
+</body>
+</html>
